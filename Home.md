@@ -11,6 +11,7 @@ The URL structure is `<hostname>/api/data/<queries>`
 One may also POST data to this URL in order to create a new record. 
 
 Valid queries are documented below and all of them can be chained together.
+
     id: ids must match exactly
     EX: <hostname>/api/data/?id=400
 
